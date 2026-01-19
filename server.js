@@ -12,7 +12,7 @@ const paymentsRouter = require('./routes/payments');
 const authRouter = require('./routes/auth');
 
 app.use(express.json());
-app.use(cors({ origin: 'http://localhost:3000', credentials: true }));
+app.use(cors({ origin: 'https://crpms-frontend-folder.onrender.com', credentials: true }));
 app.use(session({
   secret: process.env.SESSION_SECRET || 'secret',
   resave: false,
